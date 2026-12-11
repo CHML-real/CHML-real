@@ -1,103 +1,38 @@
-# Hi, I'm 이채문 (Chaemun Lee) 👋
+```python
+class ChaemunLee:
+    focus  = "math packages that measure generative models from the inside"
+    rules  = ["forward passes only", "every number ships with its error bar"]
+    stack  = ["python", "pytorch", "comfyui"]
+    now    = "flowdiv · Jacobian trace and sensitivity of video diffusion models"
+    also   = "M.S. candidate, nuclear engineering @ KINGS"
+```
 
-**AI Systems Developer · Package Developer · Generative AI Researcher · Nuclear Engineering Researcher**
+### Generative models · latent space
 
-I build Python packages and research tools for **probabilistic reasoning, temporal consistency, evidence propagation, spectral narrative analysis, and latent-space evaluation**.
+| Package | What it measures | |
+|---|---|---|
+| [**flowdiv**](https://github.com/CHML-real/flowdiv) | How strongly a flow model's prediction reacts to its own input, per noise level | [![PyPI](https://img.shields.io/pypi/v/flowdiv?label=)](https://pypi.org/project/flowdiv/) |
+| [**latent-riemannian-world**](https://github.com/lajjadred/latent-riemannian-world) | Geometry of diffusion latent spaces: pullback metrics, geodesics | [![PyPI](https://img.shields.io/pypi/v/latent-riemannian-world?label=)](https://pypi.org/project/latent-riemannian-world/) |
 
-My work sits at the intersection of **AI reasoning infrastructure**, **generative AI pipelines**, **narrative world modeling**, **mathematical package development**, and **engineering research**.
+### Reasoning · narrative structure
 
----
+| Package | What it measures | |
+|---|---|---|
+| [**temporal-belief-graph**](https://github.com/CHML-real/temporal-belief-graph) | Does event A happen before event B, and how sure are we | [![PyPI](https://img.shields.io/pypi/v/temporal-belief-graph?label=)](https://pypi.org/project/temporal-belief-graph/) |
+| [**evidence-confidence-propagation**](https://github.com/CHML-real/evidence-confidence-propagation) | How much trust survives along an evidence chain | [![PyPI](https://img.shields.io/pypi/v/evidence-confidence-propagation?label=)](https://pypi.org/project/evidence-confidence-propagation/) |
+| [**spectral-narrative-analysis**](https://github.com/CHML-real/spectral-narrative-analysis) | Whether new evidence shifts the whole structure | [![PyPI](https://img.shields.io/pypi/v/spectral-narrative-analysis?label=)](https://pypi.org/project/spectral-narrative-analysis/) |
 
-## 📦 Package Development
+### Measurements
 
-I am developing a small research-oriented package stack for narrative intelligence and AI reasoning systems.
+Raw results are published, not just claimed: 🤗 [huggingface.co/CHML-real](https://huggingface.co/CHML-real)
 
-| Layer                | Package                                                                                         | Core Question                                           |
-| -------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| Temporal Ordering    | [temporal-belief-graph](https://github.com/CHML-real/temporal-belief-graph)                     | Does event A happen before event B?                     |
-| Evidence Trust       | [evidence-confidence-propagation](https://github.com/CHML-real/evidence-confidence-propagation) | How much should we trust this evidence chain?           |
-| Structural Stability | [spectral-narrative-analysis](https://github.com/CHML-real/spectral-narrative-analysis)         | Does new evidence change the whole narrative structure? |
-
----
-
-## 🔧 What I Build
-
-* 📦 **[temporal-belief-graph](https://github.com/CHML-real/temporal-belief-graph)**
-  Probabilistic temporal belief graphs for uncertain narrative timelines, lore databases, world models, and consistency-aware generative systems.
-  [`PyPI`](https://pypi.org/project/temporal-belief-graph/)
-
-* 📦 **[evidence-confidence-propagation](https://github.com/CHML-real/evidence-confidence-propagation)**
-  Evidence-weighted confidence propagation for causal chains, uncertainty scoring, reasoning-path evaluation, and source reliability modeling.
-  [`PyPI`](https://pypi.org/project/evidence-confidence-propagation/)
-
-* 📦 **[spectral-narrative-analysis](https://github.com/CHML-real/spectral-narrative-analysis)**
-  Narrative graph stability analysis using eigenmode decomposition and spectral perturbation theory.
-  [`PyPI`](https://pypi.org/project/spectral-narrative-analysis/)
-
-* 🧪 **[latent-riemannian-benchmark](https://github.com/CHML-real/latent-riemannian-benchmark)**
-  Benchmark suite for latent-space geometry, geodesic behavior, pullback metrics, and Riemannian evaluation in generative AI systems.
+```text
+$ ls datasets/
+flowdiv-bench/                          # Z-Image Turbo, Wan 2.2 5B on an RTX 3060
+tbg-cot-bench/                          # temporal reasoning in chain-of-thought
+CHML-real-ecp-local-llm-audit-benchmark/  # evidence propagation on local LLMs
+```
 
 ---
 
-## 📦 Published / Contributed Packages
-
-| Package                                                                                         | Description                                                         | PyPI                                                                                                                               |
-| ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| [temporal-belief-graph](https://github.com/CHML-real/temporal-belief-graph)                     | Probabilistic temporal belief graph for uncertain timelines         | [![PyPI](https://badge.fury.io/py/temporal-belief-graph.svg)](https://pypi.org/project/temporal-belief-graph/)                     |
-| [evidence-confidence-propagation](https://github.com/CHML-real/evidence-confidence-propagation) | Evidence-weighted confidence propagation for causal reasoning paths | [![PyPI](https://badge.fury.io/py/evidence-confidence-propagation.svg)](https://pypi.org/project/evidence-confidence-propagation/) |
-| [spectral-narrative-analysis](https://github.com/CHML-real/spectral-narrative-analysis)         | Spectral stability analysis for narrative graphs                    | [![PyPI](https://badge.fury.io/py/spectral-narrative-analysis.svg)](https://pypi.org/project/spectral-narrative-analysis/)         |
-
----
-
-## 🧪 Research & Benchmark Projects
-
-| Project                                                                                                   | Focus                                                                                            |
-| --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [latent-riemannian-benchmark](https://github.com/CHML-real/latent-riemannian-benchmark)                   | Benchmarking latent-space geometry, geodesic solvers, pullback metrics, and LRW adapter behavior |
-| [paradigm-shifts-payoff-restructuring](https://github.com/CHML-real/paradigm-shifts-payoff-restructuring) | Game-theoretic meta-analysis of scientific revolutions and payoff restructuring                  |
-| [neural-noise-cognitive-novelty](https://github.com/lajjadred/neural-noise-cognitive-novelty)             | Algorithmic modeling of neural stochasticity, novelty, and cognitive creativity                  |
-
----
-
-## 🧠 Research Interests
-
-* Generative AI systems
-* AI reasoning infrastructure
-* Narrative intelligence systems
-* Probabilistic temporal reasoning
-* Evidence propagation and confidence modeling
-* Spectral graph analysis
-* Latent-space geometry and Riemannian methods
-* AI-assisted image/video generation
-* Nuclear engineering systems and energy modeling
-
----
-
-## 🔬 Academic Research
-
-* **M.S. candidate in Nuclear Engineering @ KINGS**
-* Research focus: **i-SMR load-following operation and ESS requirements in high-renewable energy scenarios**
-
----
-
-## 🧩 Current Direction
-
-I am currently developing a research-oriented AI pipeline that connects:
-
-**indexed text → reasoning structure → temporal belief graph → evidence confidence propagation → spectral stability analysis → latent-space control → image/video generation**
-
-The long-term goal is to build tools that help generative AI systems handle:
-
-* temporal consistency
-* evidence reliability
-* structural narrative stability
-* symbolic reasoning paths
-* latent trajectories
-* visual reconstruction
-
----
-
-## 🌐 Links
-
-* 📝 [Kakao Brunch](https://brunch.co.kr/@aichaemun) — IT, AI, and technology writing
-* 🎨 [GoingProdo](https://goingprodo.netlify.app/) — Media art, philosophy, and generative storytelling
+[Brunch](https://brunch.co.kr/@aichaemun) · [GoingProdo](https://goingprodo.netlify.app/)
