@@ -3,7 +3,7 @@ class ChaemunLee:
     focus  = "math packages that measure generative models from the inside"
     rules  = ["forward passes only", "every number ships with its error bar"]
     stack  = ["python", "pytorch", "comfyui"]
-    now    = "flowdiv · Jacobian trace and sensitivity of video diffusion models"
+    now    = "leapsim · when a generative leap is intuition and when it is hallucination"
     also   = "M.S. candidate, nuclear engineering @ KINGS"
 ```
 
@@ -22,12 +22,23 @@ class ChaemunLee:
 | [**evidence-confidence-propagation**](https://github.com/CHML-real/evidence-confidence-propagation) | How much trust survives along an evidence chain | [![PyPI](https://img.shields.io/pypi/v/evidence-confidence-propagation?label=)](https://pypi.org/project/evidence-confidence-propagation/) |
 | [**spectral-narrative-analysis**](https://github.com/CHML-real/spectral-narrative-analysis) | Whether new evidence shifts the whole structure | [![PyPI](https://img.shields.io/pypi/v/spectral-narrative-analysis?label=)](https://pypi.org/project/spectral-narrative-analysis/) |
 
+### Intuition · hallucination · knowledge growth
+
+| Package | What it measures | |
+|---|---|---|
+| [**epistemic-space**](https://github.com/CHML-real/epistemic-space) | Where an answer, an ontology and a prompt sit, so intuition, hallucination and prompt gaps are scored separately | [![PyPI](https://img.shields.io/pypi/v/epistemic-space?label=)](https://pypi.org/project/epistemic-space/) |
+| [**kledger**](https://github.com/CHML-real/kledger) | Which claims are still conjectures and which were verified, with every change logged | [![PyPI](https://img.shields.io/pypi/v/kledger?label=)](https://pypi.org/project/kledger/) |
+| [**epistemic-gate**](https://github.com/CHML-real/epistemic-gate) | Which generated candidates pass a screen with a finite-sample precision guarantee | [![PyPI](https://img.shields.io/pypi/v/epistemic-gate?label=)](https://pypi.org/project/epistemic-gate/) |
+| [**duens**](https://github.com/CHML-real/duens) | How correlated an ensemble's errors are, and what agreement is actually worth | [![PyPI](https://img.shields.io/pypi/v/duens?label=)](https://pypi.org/project/duens/) |
+| [**leapsim**](https://github.com/CHML-real/leapsim) | A synthetic world with known ground truth to test all of the above | [![PyPI](https://img.shields.io/pypi/v/leapsim?label=)](https://pypi.org/project/leapsim/) |
+
 ### Measurements
 
 Raw results are published, not just claimed: 🤗 [huggingface.co/CHML-real](https://huggingface.co/CHML-real)
 
 ```text
 $ ls datasets/
+leapsim-bench/                          # 30-seed runs of leapsim (synthetic)
 flowdiv-bench/                          # Z-Image Turbo, Wan 2.2 5B on an RTX 3060
 tbg-cot-bench/                          # temporal reasoning in chain-of-thought
 CHML-real-ecp-local-llm-audit-benchmark/  # evidence propagation on local LLMs
