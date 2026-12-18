@@ -97,24 +97,41 @@ def load_live():
         if (r.get("description") or "").strip() or r["name"] in pypi:
             continue
         owner = r["owner"]["login"]
-        txt = soft(lambda: urllib.request.urlopen(urllib.request.Request(
-            f"https://raw.githubusercontent.com/{owner}/{r['name']}/{r.get('default_branch', 'main')}/README.md",
-            headers={"User-Agent": "profile"}), timeout=20).read().decode("utf-8", "replace"))
+        req = urllib.request.Request(f"https://api.github.com/repos/{owner}/{r['name']}/readme", headers={
+            "User-Agent": "profile", "Accept": "application/vnd.github.raw+json",
+            **({"Authorization": f"Bearer {TOKEN}"} if TOKEN else {})})
+        txt = soft(lambda: urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "replace"))
         if txt:
-            readme_first[r["name"]] = first_paragraph(txt)
+            readme_first[r["name"]] = readme_summary(txt, r["name"])
 
     return {"repos": repos, "pypi": pypi, "commits": commits, "datasets": datasets, "readme_first": readme_first}
 
 
-def first_paragraph(md: str) -> str:
+META = re.compile(r"^\s*[\w .()/-]{1,30}:\s")  # "Author: ...", "License: ..."
+
+
+def clean(md: str) -> str:
+    md = re.sub(r"!\[[^\]]*\]\([^)]+\)", "", md)
+    md = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", md)
+    md = re.sub(r"<[^>]+>|[`*_]", "", md)
+    return " ".join(md.split())
+
+
+def readme_summary(md: str, repo: str) -> str:
+    """The README's title when it says more than the repo name, else its first prose paragraph."""
+    m = re.search(r"^#\s+(.+)$", md, re.M)
+    if m:
+        title = clean(m.group(1))
+        norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+        if title and norm(title) != norm(repo):
+            return title[:160]
     for block in re.split(r"\n\s*\n", md):
         b = block.strip()
-        if not b or b.startswith(("#", "<", "!", "[!", "```", "|", ">", "-", "*")):
+        if not b or b.startswith(("#", "<", "!", "[!", "```", "|", ">", "-", "*", "---")) or META.match(b):
             continue
-        b = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", b)
-        b = re.sub(r"[`*_]", "", b)
-        return " ".join(b.split())[:160]
+        return clean(b)[:160]
     return ""
+
 
 # --------------------------------------------------------------------------- model
 
