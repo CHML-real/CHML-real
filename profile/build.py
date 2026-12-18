@@ -101,8 +101,10 @@ def load_live():
             "User-Agent": "profile", "Accept": "application/vnd.github.raw+json",
             **({"Authorization": f"Bearer {TOKEN}"} if TOKEN else {})})
         txt = soft(lambda: urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "replace"))
-        if txt:
-            readme_first[r["name"]] = readme_summary(txt, r["name"])
+        summary = readme_summary(txt, r["name"]) if txt else ""
+        if not summary:
+            summary = describe_from_files(owner, r)
+        readme_first[r["name"]] = summary or humanize(r["name"])
 
     return {"repos": repos, "pypi": pypi, "commits": commits, "datasets": datasets, "readme_first": readme_first}
 
@@ -131,6 +133,53 @@ def readme_summary(md: str, repo: str) -> str:
             continue
         return shorten(clean(b))
     return ""
+
+
+def raw_file(owner: str, repo: str, path: str) -> str:
+    req = urllib.request.Request(f"https://api.github.com/repos/{owner}/{repo}/contents/{path}", headers={
+        "User-Agent": "profile", "Accept": "application/vnd.github.raw+json",
+        **({"Authorization": f"Bearer {TOKEN}"} if TOKEN else {})})
+    return soft(lambda: urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "replace"), "") or ""
+
+
+def describe_from_files(owner: str, r) -> str:
+    """No About, no README: look at what the repo actually contains."""
+    listing = soft(lambda: get_json(f"https://api.github.com/repos/{owner}/{r['name']}/contents", github=True), [])
+    names = {f["name"]: f for f in listing} if isinstance(listing, list) else {}
+    if "pyproject.toml" in names:
+        m = re.search(r'^description\s*=\s*["\'](.+?)["\']', raw_file(owner, r["name"], "pyproject.toml"), re.M)
+        if m:
+            return shorten(m.group(1))
+    if "package.json" in names:
+        d = soft(lambda: json.loads(raw_file(owner, r["name"], "package.json")), {}) or {}
+        if d.get("description"):
+            return shorten(d["description"])
+    for f in sorted(names):
+        if f.lower().endswith((".html", ".htm")):
+            t = raw_file(owner, r["name"], f)
+            for pat in (r"<title[^>]*>(.*?)</title>", r"<h1[^>]*>(.*?)</h1>"):
+                m = re.search(pat, t, re.S | re.I)
+                if m and clean(m.group(1)):
+                    return shorten(clean(html.unescape(m.group(1))))
+    for f in sorted(names):
+        if f.lower().endswith(".md"):
+            got = readme_summary(raw_file(owner, r["name"], f), r["name"])
+            if got:
+                return got
+    for f in sorted(names):
+        if f.endswith(".py"):
+            m = re.match(r'\s*(?:#![^\n]*\n)?\s*(?:"""|\'\'\')(.+?)(?:\n|"""|\'\'\')', raw_file(owner, r["name"], f), re.S)
+            if m and len(m.group(1).strip()) > 8:
+                return shorten(m.group(1).strip())
+    return ""
+
+
+ACRONYMS = {"ai", "pm", "oh", "llm", "ess", "smr", "ui", "api", "pdf", "gpu", "ml", "cot"}
+
+
+def humanize(name: str) -> str:
+    words = re.split(r"[-_.\s]+", name)
+    return " ".join(w.upper() if w.lower() in ACRONYMS else w.capitalize() for w in words if w)
 
 
 def shorten(text: str, limit: int = 160) -> str:
