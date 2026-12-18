@@ -124,13 +124,23 @@ def readme_summary(md: str, repo: str) -> str:
         title = clean(m.group(1))
         norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
         if title and norm(title) != norm(repo):
-            return title[:160]
+            return shorten(title)
     for block in re.split(r"\n\s*\n", md):
         b = block.strip()
         if not b or b.startswith(("#", "<", "!", "[!", "```", "|", ">", "-", "*", "---")) or META.match(b):
             continue
-        return clean(b)[:160]
+        return shorten(clean(b))
     return ""
+
+
+def shorten(text: str, limit: int = 160) -> str:
+    """First sentence when it is long enough, otherwise cut on a word boundary."""
+    m = re.match(r"(.{30,}?[.!?。])(\s|$)", text)
+    if m and len(m.group(1)) <= limit:
+        return m.group(1)
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:—-") + "…"
 
 
 # --------------------------------------------------------------------------- model
