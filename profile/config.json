@@ -14,9 +14,7 @@
     ],
     "also": "M.S. candidate, nuclear engineering @ KINGS"
   },
-  "exclude": [
-    "CHMLabs_study01"
-  ],
+  "exclude": [],
   "exclude_suffixes": [
     "-bench",
     "-benchmark"
@@ -159,5 +157,6 @@
       "CHML-real-ecp-local-llm-audit-benchmark": "evidence propagation on local LLMs"
     }
   },
-  "activity_weeks": 26
+  "activity_weeks": 26,
+  "exclude_pattern": "(^|[-_.])(study|test|tests|sandbox|playground|scratch|tmp|temp|demo-old|backup)\\d*($|[-_.])"
 }

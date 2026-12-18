@@ -198,6 +198,7 @@ def build_model(data):
     over = CFG.get("overrides", {})
     excl = set(CFG.get("exclude", []))
     suffixes = tuple(CFG.get("exclude_suffixes", []))
+    pattern = CFG.get("exclude_pattern", "")
     sections = {s["key"]: {**s, "items": []} for s in CFG["sections"]}
     fallback = CFG["sections"][-1]["key"]
     items = []
@@ -205,7 +206,7 @@ def build_model(data):
         name = r["name"]
         ext = r.get("_external")
         if not ext and (r.get("private") or r.get("fork") or r.get("archived") or name.lower() == USER.lower()
-                        or name in excl or name.endswith(suffixes)):
+                        or name in excl or name.endswith(suffixes) or (pattern and re.search(pattern, name, re.I))):
             continue
         o = {**over.get(name, {}), **(ext or {})}
         pkg = data["pypi"].get(name)
