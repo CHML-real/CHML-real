@@ -1,0 +1,73 @@
+{
+  "user": "CHML-real",
+  "header": {
+    "name": "ChaemunLee",
+    "focus": "math packages that measure generative models from the inside",
+    "rules": ["forward passes only", "every number ships with its error bar"],
+    "stack": ["python", "pytorch", "comfyui"],
+    "also": "M.S. candidate, nuclear engineering @ KINGS"
+  },
+  "exclude": [],
+  "exclude_suffixes": ["-bench"],
+  "sections": [
+    {
+      "key": "generative",
+      "title": "Generative models · latent space",
+      "hue": "violet",
+      "keywords": ["diffusion", "latent", "flow", "comfyui", "generative", "riemannian", "video", "image"]
+    },
+    {
+      "key": "reasoning",
+      "title": "Reasoning · narrative structure",
+      "hue": "blue",
+      "keywords": ["belief", "evidence", "narrative", "temporal", "reasoning", "chain-of-thought", "spectral"]
+    },
+    {
+      "key": "epistemic",
+      "title": "Intuition · hallucination · knowledge growth",
+      "hue": "teal",
+      "keywords": ["epistemic", "hallucination", "intuition", "ensemble", "conjecture", "ledger", "leap", "knowledge"]
+    },
+    {
+      "key": "energy",
+      "title": "Nuclear · energy systems",
+      "hue": "amber",
+      "keywords": ["smr", "nuclear", "reactor", "ess", "energy", "grid", "power"]
+    },
+    {
+      "key": "more",
+      "title": "More",
+      "hue": "rose",
+      "keywords": []
+    }
+  ],
+  "overrides": {
+    "flowdiv": {"section": "generative", "description": "How strongly a flow model's prediction reacts to its own input, per noise level"},
+    "ComfyUI-Flinch": {"section": "generative"},
+    "temporal-belief-graph": {"section": "reasoning", "description": "Does event A happen before event B, and how sure are we"},
+    "evidence-confidence-propagation": {"section": "reasoning", "description": "How much trust survives along an evidence chain"},
+    "spectral-narrative-analysis": {"section": "reasoning", "description": "Whether new evidence shifts the whole structure"},
+    "epistemic-space": {"section": "epistemic", "description": "Where an answer, an ontology and a prompt sit, so intuition, hallucination and prompt gaps are scored separately"},
+    "kledger": {"section": "epistemic", "description": "Which claims are still conjectures and which were verified, with every change logged"},
+    "epistemic-gate": {"section": "epistemic", "description": "Which generated candidates pass a screen with a finite-sample precision guarantee"},
+    "duens": {"section": "epistemic", "description": "How correlated an ensemble's errors are, and what agreement is actually worth"},
+    "leapsim": {"section": "epistemic", "description": "A synthetic world with known ground truth to test all of the above", "now": "when a generative leap is intuition and when it is hallucination"}
+  },
+  "external": [
+    {
+      "owner": "lajjadred",
+      "name": "latent-riemannian-world",
+      "section": "generative",
+      "description": "Geometry of diffusion latent spaces: pullback metrics, geodesics"
+    }
+  ],
+  "datasets": {
+    "comments": {
+      "leapsim-bench": "30-seed runs of leapsim (synthetic)",
+      "flowdiv-bench": "Z-Image Turbo, Wan 2.2 5B on an RTX 3060",
+      "tbg-cot-bench": "temporal reasoning in chain-of-thought",
+      "CHML-real-ecp-local-llm-audit-benchmark": "evidence propagation on local LLMs"
+    }
+  },
+  "activity_weeks": 26
+}
