@@ -1,5 +1,5 @@
 <!-- AUTO:header:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="class ChaemunLee — now: ismr-ess-simulation · Author: 이채문 (Lee Chaemun), KEPCO International Nuclear…" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="class ChaemunLee — now: ismr-ess-simulation · i-SMR Load-Following and ESS Requirement Simulation" width="100%"></picture>
 <!-- AUTO:header:end -->
 
 <!-- AUTO:packages:start -->
@@ -10,7 +10,6 @@
 <a href="https://github.com/lajjadred/latent-riemannian-world"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/latent-riemannian-world-dark.svg"><img src="assets/cards/latent-riemannian-world-light.svg" alt="latent-riemannian-world: Geometry of diffusion latent spaces: pullback metrics, geodesics" width="49%"></picture></a>
 <a href="https://github.com/CHML-real/CH.MLab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ch.mlab-dark.svg"><img src="assets/cards/ch.mlab-light.svg" alt="CH.MLab: CH.MLab is a local web app that sits in front of ComfyUI. You pick images, clips and sounds from a library, write a prompt with @Image1-style references, and ge" width="49%"></picture></a>
 <a href="https://github.com/CHML-real/ComfyUI-Flinch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/comfyui-flinch-dark.svg"><img src="assets/cards/comfyui-flinch-light.svg" alt="ComfyUI-Flinch: Samplers for flow-matching video models (Wan, LTX, HunyuanVideo, Z-Image) that change the result on purpose: control the amount of detail by steering the sample" width="49%"></picture></a>
-<a href="https://github.com/CHML-real/latent-riemannian-benchmark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/latent-riemannian-benchmark-dark.svg"><img src="assets/cards/latent-riemannian-benchmark-light.svg" alt="latent-riemannian-benchmark: Official/collaborator-facing benchmark suite for latent Riemannian geometry methods, including analytic baselines, synthetic metrics, pullback validation, and LRW adapter evidence tests." width="49%"></picture></a>
 </p>
 
 ### Reasoning · narrative structure
@@ -19,7 +18,6 @@
 <a href="https://github.com/CHML-real/spectral-narrative-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/spectral-narrative-analysis-dark.svg"><img src="assets/cards/spectral-narrative-analysis-light.svg" alt="spectral-narrative-analysis: Whether new evidence shifts the whole structure" width="49%"></picture></a>
 <a href="https://github.com/CHML-real/evidence-confidence-propagation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/evidence-confidence-propagation-dark.svg"><img src="assets/cards/evidence-confidence-propagation-light.svg" alt="evidence-confidence-propagation: How much trust survives along an evidence chain" width="49%"></picture></a>
 <a href="https://github.com/CHML-real/temporal-belief-graph"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/temporal-belief-graph-dark.svg"><img src="assets/cards/temporal-belief-graph-light.svg" alt="temporal-belief-graph: Does event A happen before event B, and how sure are we" width="49%"></picture></a>
-<a href="https://github.com/CHML-real/CHML-real-ecp-local-llm-audit-benchmark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/chml-real-ecp-local-llm-audit-benchmark-dark.svg"><img src="assets/cards/chml-real-ecp-local-llm-audit-benchmark-light.svg" alt="CHML-real-ecp-local-llm-audit-benchmark: Local Ollama benchmark for Evidence Confidence Propagation as a multi-hop LLM evidence-chain audit layer." width="49%"></picture></a>
 </p>
 
 ### Intuition · hallucination · knowledge growth
@@ -35,16 +33,20 @@
 ### Nuclear · energy systems
 
 <p>
-<a href="https://github.com/CHML-real/ismr-ess-simulation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ismr-ess-simulation-dark.svg"><img src="assets/cards/ismr-ess-simulation-light.svg" alt="ismr-ess-simulation: Author: 이채문 (Lee Chaemun), KEPCO International Nuclear Graduate School (KINGS)" width="49%"></picture></a>
+<a href="https://github.com/CHML-real/ismr-ess-simulation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ismr-ess-simulation-dark.svg"><img src="assets/cards/ismr-ess-simulation-light.svg" alt="ismr-ess-simulation: i-SMR Load-Following and ESS Requirement Simulation" width="49%"></picture></a>
+</p>
+
+### Teaching · workshops
+
+<p>
+<a href="https://github.com/CHML-real/campus-automation-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/campus-automation-lab-dark.svg"><img src="assets/cards/campus-automation-lab-light.svg" alt="campus-automation-lab: 캠퍼스 업무자동화 · 이채문 실습실" width="49%"></picture></a>
+<a href="https://github.com/CHML-real/knut-ai-workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/knut-ai-workshop-dark.svg"><img src="assets/cards/knut-ai-workshop-light.svg" alt="knut-ai-workshop: 교통대 대학행정 AI 개발 실습" width="49%"></picture></a>
+<a href="https://github.com/CHML-real/oh-pm-workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oh-pm-workshop-dark.svg"><img src="assets/cards/oh-pm-workshop-light.svg" alt="oh-pm-workshop: " width="49%"></picture></a>
 </p>
 
 ### More
 
 <p>
-<a href="https://github.com/CHML-real/campus-automation-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/campus-automation-lab-dark.svg"><img src="assets/cards/campus-automation-lab-light.svg" alt="campus-automation-lab: " width="49%"></picture></a>
-<a href="https://github.com/CHML-real/knut-ai-workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/knut-ai-workshop-dark.svg"><img src="assets/cards/knut-ai-workshop-light.svg" alt="knut-ai-workshop: 로컬에서는 index.html을 열어 설치부터 시작하세요. 1일차 day1.py, 2일차 day2.py를 실행합니다. 자료는 data, 출력은 results 폴더에 있습니다. 수강생은 기존 프로그램에 장기 미회신 목록과 집행 증가 분석 슬라이드를 추가합니다." width="49%"></picture></a>
-<a href="https://github.com/CHML-real/oh-pm-workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oh-pm-workshop-dark.svg"><img src="assets/cards/oh-pm-workshop-light.svg" alt="oh-pm-workshop: " width="49%"></picture></a>
-<a href="https://github.com/CHML-real/CHMLabs_study01"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/chmlabs_study01-dark.svg"><img src="assets/cards/chmlabs_study01-light.svg" alt="CHMLabs_study01: Personal Study for Model Training" width="49%"></picture></a>
 <a href="https://github.com/CHML-real/paradigm-shifts-payoff-restructuring"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/paradigm-shifts-payoff-restructuring-dark.svg"><img src="assets/cards/paradigm-shifts-payoff-restructuring-light.svg" alt="paradigm-shifts-payoff-restructuring: Game-theoretic meta-analysis of 7 scientific revolutions — companion to &quot;Beyond Deductive Machinery&quot; (DOI: 10.5281/zenodo.20459277" width="49%"></picture></a>
 </p>
 <!-- AUTO:packages:end -->
