@@ -41,7 +41,7 @@
 <p>
 <a href="https://github.com/CHML-real/campus-automation-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/campus-automation-lab-dark.svg"><img src="assets/cards/campus-automation-lab-light.svg" alt="campus-automation-lab: 캠퍼스 업무자동화 · 이채문 실습실" width="49%"></picture></a>
 <a href="https://github.com/CHML-real/knut-ai-workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/knut-ai-workshop-dark.svg"><img src="assets/cards/knut-ai-workshop-light.svg" alt="knut-ai-workshop: 교통대 대학행정 AI 개발 실습" width="49%"></picture></a>
-<a href="https://github.com/CHML-real/oh-pm-workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oh-pm-workshop-dark.svg"><img src="assets/cards/oh-pm-workshop-light.svg" alt="oh-pm-workshop: " width="49%"></picture></a>
+<a href="https://github.com/CHML-real/oh-pm-workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oh-pm-workshop-dark.svg"><img src="assets/cards/oh-pm-workshop-light.svg" alt="oh-pm-workshop: 발전소 오버홀 PM 실습" width="49%"></picture></a>
 </p>
 
 ### More
