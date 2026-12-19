@@ -1,5 +1,5 @@
 <!-- AUTO:header:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="class ChaemunLee — now: ontology-from-being · 철학의 존재론에서 시작해 OWL, SHACL, 지식그래프, LLM 검증까지 가는 온톨로지 공부용 주…" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="class ChaemunLee — now: ontology-from-being · A set of Jupyter notebooks for learning ontology, start…" width="100%"></picture>
 <!-- AUTO:header:end -->
 
 <!-- AUTO:packages:start -->
@@ -28,6 +28,7 @@
 <a href="https://github.com/CHML-real/epistemic-gate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/epistemic-gate-dark.svg"><img src="assets/cards/epistemic-gate-light.svg" alt="epistemic-gate: Which generated candidates pass a screen with a finite-sample precision guarantee" width="49%"></picture></a>
 <a href="https://github.com/CHML-real/kledger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/kledger-dark.svg"><img src="assets/cards/kledger-light.svg" alt="kledger: Which claims are still conjectures and which were verified, with every change logged" width="49%"></picture></a>
 <a href="https://github.com/CHML-real/epistemic-space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/epistemic-space-dark.svg"><img src="assets/cards/epistemic-space-light.svg" alt="epistemic-space: Where an answer, an ontology and a prompt sit, so intuition, hallucination and prompt gaps are scored separately" width="49%"></picture></a>
+<a href="https://github.com/CHML-real/ontology-from-being"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ontology-from-being-dark.svg"><img src="assets/cards/ontology-from-being-light.svg" alt="ontology-from-being: A set of Jupyter notebooks for learning ontology, starting from philosophical ontology and working up to OWL, SHACL, knowledge graphs and checking LLM output." width="49%"></picture></a>
 </p>
 
 ### Nuclear · energy systems
@@ -47,7 +48,6 @@
 ### More
 
 <p>
-<a href="https://github.com/CHML-real/ontology-from-being"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ontology-from-being-dark.svg"><img src="assets/cards/ontology-from-being-light.svg" alt="ontology-from-being: 철학의 존재론에서 시작해 OWL, SHACL, 지식그래프, LLM 검증까지 가는 온톨로지 공부용 주피터 노트북 모음입니다." width="49%"></picture></a>
 <a href="https://github.com/CHML-real/paradigm-shifts-payoff-restructuring"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/paradigm-shifts-payoff-restructuring-dark.svg"><img src="assets/cards/paradigm-shifts-payoff-restructuring-light.svg" alt="paradigm-shifts-payoff-restructuring: Game-theoretic meta-analysis of 7 scientific revolutions — companion to &quot;Beyond Deductive Machinery&quot; (DOI: 10.5281/zenodo.20459277" width="49%"></picture></a>
 </p>
 <!-- AUTO:packages:end -->
